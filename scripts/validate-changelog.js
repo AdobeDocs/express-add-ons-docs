@@ -3,8 +3,6 @@ const path = require("node:path");
 
 const ROOT_DIR = path.resolve(__dirname, "..");
 const DEFAULT_DATA_FILE = fs.existsSync(path.join(ROOT_DIR, "src/pages/changelog-data.yaml"))
-  ? path.join(ROOT_DIR, "src/pages/changelog-data.yaml")
-  : path.join(ROOT_DIR, "src/pages/changelog-data.yml");
 
 const ALLOWED_TOP_KEYS = new Set(["modules", "rssfeed", "releases"]);
 const ALLOWED_RELEASE_KEYS = new Set(["version", "date", "kind", "title", "summary", "breaking", "changes"]);
