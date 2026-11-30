@@ -1,9 +1,10 @@
-# changelog-data.yml
+# changelog-data.yaml
 rssfeed : "https://raw.githubusercontent.com/AdobeDocs/express-add-ons-docs/refs/heads/main/src/pages/feed.xml"
 
 releases:
 
-  - date: 2026-11-24
+  - version: 1.0.0
+    date: 2026-11-24
     changes:
       - type: improved
         text: "[`currentUser.userId()`](../../references/addonsdk/app-current-user.md#userid) is now deprecated and being enforced. Following the **November 15, 2026** removal date, calling it fails with an error in the following cases:"
@@ -13,14 +14,16 @@ releases:
       - type: improved
         text: "Add-ons submitted on or before that date continue to work, but log a deprecation warning to the browser console. To avoid errors, migrate to [`currentUser.identity()`](../../references/addonsdk/app-current-user.md#identity), which returns the user's SHA-256 hashed canonical `userId` and any associated `legacyIds`. See the [How-to Guide](../learn/how-to/user-info.md) for details."
 
-  - date: 2026-09-07
+  - version: 1.0.0
+    date: 2026-09-07
     changes:
       - type: improved
         text: "The **Large Document Support add-on check** [skill](../learn/platform-concepts/large-document-support.md#large-document-support-checker-skill) is now more capable: it scans your add-on's source directly (no build step or bundling), explains why each finding breaks and shows a before/after fix, can apply the fixes on request, and doubles as a CI or pre-commit gate."
       - type: improved
         text: "[Large Document Support](../learn/platform-concepts/large-document-support.md) concepts and [how-to](../learn/how-to/large-document-support.md) guides have been amended to better clarify how mutating APIs must belong to the [`keepContentActiveDuringAsync()`](../../references/document-sandbox/document-apis/classes/editor.md#keepcontentactiveduringasync) second lambda function."
 
-  - date: 2026-09-01
+  - version: 1.0.0
+    date: 2026-09-01
     changes:
       - type: new
         text: "Connected Enterprise consolidates a user's enterprise profiles into a single profile, which can result in changes to their user ID. A new [`currentUser.identity()`](../../references/addonsdk/app-current-user.md#identity) method in the [`addOnUISdk.app.currentUser`](../../references/addonsdk/app-current-user.md) API returns the user's SHA-256 hashed canonical ID and associated legacy IDs, enabling add-ons to reconcile user data across pre- and post-consolidation profiles. See the updated [How-to Guide](../learn/how-to/user-info.md) for details."
@@ -31,7 +34,8 @@ releases:
       - type: stabilized
         text: "The [`link()`](../../references/addonsdk/app-document.md#link) method and the [`LinkOptions`](../../references/addonsdk/addonsdk-constants.md) parameter are now stable and no longer require the `experimentalApis` flag in your add-on's `manifest.json`."
 
-  - date: 2026-08-03
+  - version: 1.0.0
+    date: 2026-08-03
     changes:
       - type: stabilized
         text: "The following APIs are now stable and no longer require the `experimentalApis` flag in your add-on's `manifest.json`:"
@@ -55,7 +59,8 @@ releases:
       - text: "**Large Document Support: Phase 2**"
       - text: "[Large Document Support](../learn/platform-concepts/large-document-support.md) has reached **Phase 2**: the new APIs are now stable, the deprecated ones are being removed, and the migration window is open—time to migrate, test, and resubmit."
 
-  - date: 2026-06-18
+  - version: 1.0.0
+    date: 2026-06-18
     changes:
       - type: new
         text: "New [Large Document Support](../learn/platform-concepts/large-document-support.md) concepts guide explaining how Adobe Express will handle large documents in the future, including the active/inactive page model, the `ActivePageNode` hierarchy, compatibility mode, and the phased rollout timeline."
@@ -66,12 +71,14 @@ releases:
       - text: "**Large Document Support**"
       - text: "Adobe Express is evolving to handle documents with a large number of pages. This is a major change that _may_ require you to update your add-on to be compatible with the new model. Read the [Large Document Support](../learn/platform-concepts/large-document-support.md) guide to learn more."
 
-  - date: 2026-05-19
+  - version: 1.0.0
+    date: 2026-05-19
     changes:
       - type: new
         text: "New [Deprecation Policy](../learn/platform-concepts/deprecation-policy.md) guide explaining the API lifecycle from the developer's and user's perspective."
 
-  - date: 2026-03-26
+  - version: 1.0.0
+    date: 2026-03-26
     changes:
       - type: stabilized
         text: "The [`Node.resize()`](../../references/document-sandbox/document-apis/classes/node.md#resize) Document API and related APIs are no longer experimental and no longer require the `experimentalApis` flag in your manifest."
@@ -80,7 +87,8 @@ releases:
       - type: new
         text: "**Experimental** [`ReplaceMediaWithEditedImageOptions`](../../references/document-sandbox/document-apis/interfaces/replace-media-with-edited-image-options.md) interface: Options for `replaceMediaWithEditedImage()`, including the `preserveCutoutFilter` property."
 
-  - date: 2026-03-13
+  - version: 1.0.0
+    date: 2026-03-13
     changes:
       - type: improved
         text: "[Create Renditions](../learn/how-to/create-renditions.md) - Guide now covers [`VisualNode.createRendition()`](../../references/document-sandbox/document-apis/classes/visual-node.md#createrendition), which captures individual elements (shapes, groups, text) as PNG or JPEG from the Document Sandbox. Also documents [`isPresentation()`](../../references/addonsdk/app-document.md#ispresentation) for checking document type before offering PPTX export, which is only available for presentation-type documents."
@@ -89,7 +97,8 @@ releases:
       - type: improved
         text: "[Use PDF and PowerPoint](../learn/how-to/use-pdf-powerpoint.md) - Guide corrected to use [`importPresentation()`](../../references/addonsdk/app-document.md#importpresentation) method, and clarified that only `.pptx` format is supported (legacy `.ppt` not supported)."
 
-  - date: 2026-02-06
+  - version: 1.0.0
+    date: 2026-02-06
     changes:
       - type: new
         text: "We have added new APIs to generate image rendition of visual nodes directly from the document sandbox."
@@ -104,7 +113,8 @@ releases:
       - type: new
         text: "**Experimental** [`addOnUISdk.app.document.isPresentation()`](../../references/addonsdk/app-document.md#ispresentation) asynchronous method - Returns `true` if the document is a presentation, `false` if not."
 
-  - date: 2026-01-26
+  - version: 1.0.0
+    date: 2026-01-26
     changes:
       - type: new
         text: "We have added new APIs for threaded text handling across multiple frames, as well as new accessors for retrieving a flattened list of all descendant nodes and text content within the page and visual node containers."
@@ -123,7 +133,8 @@ releases:
       - type: improved
         text: "**Experimental** [`ThreadedTextContentModel.frames`](../../references/document-sandbox/document-apis/classes/threaded-text-content-model.md#frames) property - Updated to properly support the new threaded text implementation with [`ThreadedTextList`](../../references/document-sandbox/document-apis/classes/threaded-text-list.md)."
 
-  - date: 2026-01-13
+  - version: 1.0.0
+    date: 2026-01-13
     changes:
       - type: new
         text: "New [Add-on Architecture](../learn/platform-concepts/architecture.md) guide with dual-runtime system explanation, SDK imports and usage, and cross-runtime communication patterns."
@@ -147,14 +158,16 @@ releases:
       - text: "The Adobe Express Add-on MCP Server (Beta) has been replaced by the **[Adobe Express Developer MCP Server](./local-development/mcp-server.md)**, which is now officially supported and production ready."
       - text: "It ships under a new npm package (`@adobe/express-developer-mcp`) and supersedes the beta version (`@adobe/express-add-on-dev-mcp`) now deprecated, in all MCP configurations. Learn how to set it up and use it to enhance your development workflow in compatible editors such as Cursor."
 
-  - date: 2025-12-28
+  - version: 1.0.0
+    date: 2025-12-28
     changes:
       - type: new
         text: "**SVG image support** in [`addImage()`](../../references/addonsdk/app-document.md#addimage) - You can now import SVG files (`image/svg+xml`) to the document using the `addImage()` method."
       - type: improved
         text: "[`getSelectedPageIds()`](../../references/addonsdk/app-document.md#getselectedpageids) method **promoted from experimental to stable** - Retrieve the currently selected page IDs in the document. The [`experimentalApis`](../../references/manifest/index.md#requirements) flag is no longer required to use this API."
 
-  - date: 2025-11-29
+  - version: 1.0.0
+    date: 2025-11-29
     changes:
       - type: new
         text: "It's now easier to identify Console logs coming from the CLI or Code Playground, because they automatically include new [helpful prefixes](code-playground-workflow.md#debugging) such as `[Playground: Add-on]`, `[Playground: Script]`, and `[Add-on: <add-on-name>]`."
@@ -185,7 +198,8 @@ releases:
           [Workflow & Productivity](code-playground-workflow.md)
           [Troubleshooting](code-playground-troubleshooting.md)
 
-  - date: 2025-11-10
+  - version: 1.0.0
+    date: 2025-11-10
     changes:
       - type: new
         text: "New [Known Issues & Limitations](./local-development/known-issues-limitations.md#chrome-local-network-access-restriction) documentation for Chrome Local Network Access restriction (Chrome 142+) that affects local add-on development"
@@ -194,7 +208,8 @@ releases:
       - type: new
         text: "Added informational alert in the [Browser debugging guide](./local-development/browser.md) to notify Chrome users about the Local Network Access permission requirement"
 
-  - date: 2025-10-08
+  - version: 1.0.0
+    date: 2025-10-08
     changes:
       - type: new
         text: "**Experimental** [`id`](../../references/document-sandbox/document-apis/classes/text-content-model.md#id) property - Unique identifier for text content models"
@@ -243,7 +258,8 @@ releases:
       - type: improved
         text: "Removed experimental warnings from documentation guides for all APIs promoted to stable, including the [Use Text](../learn/how-to/use-text.md) guide"
 
-  - date: 2025-10-02
+  - version: 1.0.0
+    date: 2025-10-02
     changes:
       - type: new
         text: "New [`ImportAddOnData`](../../references/addonsdk/addonsdk-app.md#importaddondata) parameter support for enhanced metadata tracking on imported media in [`addImage()`](../../references/addonsdk/app-document.md#addimage), [`addVideo()`](../../references/addonsdk/app-document.md#addvideo), [`addAnimatedImage()`](../../references/addonsdk/app-document.md#addanimatedimage), and [`enableDragToDocument()`](../../references/addonsdk/addonsdk-app.md#enabledragtodocument) methods."
@@ -264,7 +280,8 @@ releases:
       - type: improved
         text: "[Element Metadata](../learn/how-to/element-metadata.md)"
 
-  - date: 2025-09-10
+  - version: 1.0.0
+    date: 2025-09-10
     changes:
       - type: new
         text: "New Text Replacement APIs: [`appendText()`](../../references/document-sandbox/document-apis/classes/text-node-content-model.md#appendtext), [`deleteText()`](../../references/document-sandbox/document-apis/classes/text-node-content-model.md#deleteText), [`insertText()`](../../references/document-sandbox/document-apis/classes/text-node-content-model.md#insertText), and [`replaceText()`](../../references/document-sandbox/document-apis/classes/text-node-content-model.md#replaceText)."
@@ -287,14 +304,16 @@ releases:
       - type: improved
         text: "The [`BitmapImage`](../../references/document-sandbox/document-apis/classes/bitmap-image.md) has been converted from an interface to a class."
 
-  - date: 2025-09-01
+  - version: 1.0.0
+    date: 2025-09-01
     changes:
       - type: new
         text: "Introduced a new [guide](../getting-started/local-development/mcp-server.md) with the release of our public beta **Adobe Express Add-on MCP Server**."
       - type: new
         text: "With MCP-enabled IDEs (Cursor, Claude Desktop, VS Code etc.), developers can [connect to the Adobe Express Add-on MCP Server (Beta)](../getting-started/local-development/mcp-server.md) to accelerate their add-on development with contextually-aware responses and reduced hallucinations from their AI-assistants."
 
-  - date: 2025-08-25
+  - version: 1.0.0
+    date: 2025-08-25
     changes:
       - type: new
         text: "New experimental [`getSelectedPageIds()`](../../references/addonsdk/app-document.md#getselectedpageids) method to the [`addOnUISdk.app.document`](../../references/addonsdk/app-document.md) API. This method retrieves the currently selected page IDs in the document, useful for getting metadata or performing operations on only the pages that the user has selected."
@@ -311,12 +330,14 @@ releases:
       - type: improved
         text: "[FAQ](../support/faq.md) with a new comprehensive entry about available add-on permissions and their configuration, plus updated supported file formats for imported content organized by category (Image, Design, Video, Audio)."
 
-  - date: 2025-08-14
+  - version: 1.0.0
+    date: 2025-08-14
     changes:
       - type: new
         text: "The [Code Playground](code-playground.md) now includes a download feature that allows developers to export their playground code as a zip file containing both the add-on folder structure and a standalone script file. This enables seamless transition from prototyping in the playground to local development using the CLI."
 
-  - date: 2025-07-27
+  - version: 1.0.0
+    date: 2025-07-27
     changes:
       - type: new
         text: "New [`isAnonymousUser()`](../../references/addonsdk/app-current-user.md#isanonymoususer) method to the [`addOnUISdk.app.currentUser`](../../references/addonsdk/app-current-user.md) API. This method returns a boolean indicating whether the current user is browsing as a guest (not logged in)."
@@ -341,7 +362,8 @@ releases:
       - type: improved
         text: "The [Grids add-on tutorial](../learn/how-to/tutorials/grids-addon.md) has been updated to use the Adobe Express native [Color Picker](../../references/ui-components/color-picker.md) instead of the hidden `<input>` element workaround."
 
-  - date: 2025-07-25
+  - version: 1.0.0
+    date: 2025-07-25
     changes:
       - type: new
         text: "The Text API has been updated to include Super/SubScript via the `baselineShift` property of the [CharacterStyles](../../references/document-sandbox/document-apis/interfaces/character-styles.md) interface. The corresponding [TextScriptStyle](../../references/document-sandbox/document-apis/enumerations/text-script-style.md) enumerable has been added. The new API has been introduced as stable."
@@ -352,24 +374,28 @@ releases:
       - type: new
         text: "New [`UnknownMediaRectangleNode`](../../references/document-sandbox/document-apis/classes/unknown-media-rectangle-node.md), a subclass of [`MediaRectangleNode`](../../references/document-sandbox/document-apis/classes/media-rectangle-node.md) for cases where the media type is not yet supported by the API."
 
-  - date: 2025-07-11
+  - version: 1.0.0
+    date: 2025-07-11
     changes:
       - type: new
         text: "New [Markdown Parser add-on tutorial](../learn/how-to/tutorials/markdown-parser-text-api.md) covering the Text API, while building from scratch an add-on capable of parsing Markdown files and converting them into rich text directly within an Adobe Express document."
       - type: new
         text: "New [Resize and Rescale Elements](../learn/how-to/resize-elements.md) how-to guide, which covers the new Resize/Rescale APIs, and provides examples and code snippets."
 
-  - date: 2025-06-19
+  - version: 1.0.0
+    date: 2025-06-19
     changes:
       - type: new
         text: "The [Page Metadata API](../../references/addonsdk/app-document.md#pagemetadata) now includes new properties to detect audio, video, and animated content on pages. You can retrieve duration information for pages with temporal content (such as timelines). We've also updated the [how-to guide](../learn/how-to/page-metadata.md) to cover these new capabilities."
 
-  - date: 2025-06-06
+  - version: 1.0.0
+    date: 2025-06-06
     changes:
       - type: improved
         text: "Enhanced monetization guidelines documentation in the [Public add-on Distribution guide](../build/distribute/public-dist.md#step-8-enter-the-monetization-details) with additional clarity on Adobe's requirements and recommendations for monetizing add-ons. Developers are encouraged to carefully review the updated [monetization guidelines](../build/distribute/guidelines/monetization.md) for the latest information."
 
-  - date: 2025-05-27
+  - version: 1.0.0
+    date: 2025-05-27
     changes:
       - type: new
         text: "Four new Resize/Rescale APIs have been added to the [Node](../../references/document-sandbox/document-apis/classes/node.md) class as experimental features:"
@@ -386,7 +412,8 @@ releases:
           [StandaloneTextNode](../../references/document-sandbox/document-apis/classes/standalone-text-node.md): displays text in a single frame.
           [ThreadedTextNode](../../references/document-sandbox/document-apis/classes/threaded-text-node.md): supports text that can flow across multiple frames.
 
-  - date: 2025-05-26
+  - version: 1.0.0
+    date: 2025-05-26
     changes:
       - type: new
         text: "Added support for retrieving published (shared) document links via the new [`LinkOptions`](../../references/addonsdk/addonsdk-constants.md) enumerable in [`addOnUISdk.app.document.link()`](../../references/addonsdk/app-document.md#link), along with the `documentPublishedLinkAvailable` event, which is triggered when the published link becomes available. Both updates are reflected in the [Document Metadata How-to Guide](../learn/how-to/document-metadata.md)."
@@ -395,7 +422,8 @@ releases:
       - type: improved
         text: "[`@adobe-ccwebext/ccweb-add-on-sdk-types`](https://github.com/adobe/create-ccweb-add-on/releases): Type Definitions for the CLI have been updated to version `1.17.0`."
 
-  - date: 2025-05-16
+  - version: 1.0.0
+    date: 2025-05-16
     changes:
       - type: improved
         text: "We’ve **completely revamped the information architecture** of the site! 🎉 The new structure is designed to make content easier to navigate, whether you’re just getting started or you’ve been building add-ons for a while. This update aims to reduce friction, surface what matters most, and help both newcomers and experienced developers find their way faster. Among the changes, we have:"
@@ -417,12 +445,14 @@ releases:
       - type: improved
         text: "While there are redirects in place, please **add** `https://express.adobe.com/static/oauth-redirect.html` **to the list of allowed redirect URIs** in your OAuth provider configuration in addition to the existing `https://new.express.adobe.com/static/oauth-redirect.html`. For more details, see the [OAuth2 guide](../learn/how-to/oauth2.md#login-and-logout-flows)."
 
-  - date: 2025-05-07
+  - version: 1.0.0
+    date: 2025-05-07
     changes:
       - type: new
         text: "New [Using Lit & TypeScript Guide](../learn/how-to/tutorials/using-lit-typescript.md) to help developers understand and use Lit and TypeScript in their add-ons."
 
-  - date: 2025-05-05
+  - version: 1.0.0
+    date: 2025-05-05
     changes:
       - type: improved
         text: "There are a few notable changes regarding the [Color Picker APIs](../../references/addonsdk/addonsdk-app.md#showcolorpicker), which have now moved to stable:"
@@ -433,7 +463,8 @@ releases:
       - type: improved
         text: "Renamed the TextType enumerable to [`TextLayout`](../../references/document-sandbox/document-apis/enumerations/text-layout.md) in the Text APIs."
 
-  - date: 2025-04-22
+  - version: 1.0.0
+    date: 2025-04-22
     changes:
       - type: improved
         text: "The [Code Playground](code-playground.md) documentation has been updated with details about the new [Script Mode](code-playground-script-mode.md#how-to-use-script-mode) and [Local Persistence](code-playground-workflow.md) features, as well as additional details around existing features. The updates include:"
@@ -444,7 +475,8 @@ releases:
           Additional guidance on transitioning code between modes.
           New keyboard shortcuts for improved productivity.
 
-  - date: 2025-04-10
+  - version: 1.0.0
+    date: 2025-04-10
     changes:
       - type: new
         text: "New [`link()`](../../references/addonsdk/app-document.md#link) method added to the `addOnUISdk.app.document` reference and [Document Metadata How-to Guide](../learn/how-to/document-metadata.md). This method retrieves the document link and triggers a `documentLinkAvailable` event when the link is available."
@@ -453,7 +485,8 @@ releases:
       - type: new
         text: "Fixes `fromRGB()` method reference in the [Using Color How-to](../learn/how-to/use-color.md)."
 
-  - date: 2025-04-03
+  - version: 1.0.0
+    date: 2025-04-03
     changes:
       - type: new
         text: "A new [`hasUnavailableFonts()`](../../references/document-sandbox/document-apis/classes/text-content-model.md#hasunavailablefonts) method is added to [`TextContentModel`](../../references/document-sandbox/document-apis/classes/text-content-model.md) class, which returns true if the text contains any fonts unavailable to the current user."
@@ -482,9 +515,9 @@ releases:
       - type: improved
         text: "Node-related tooling requirements are now:"
       - type: improved
-        text: "Minimum `node` version: 18"
+        text: "Minimum `node` version: 1.0.08"
       - type: improved
-        text: "Minimum `npm` version: 10"
+        text: "Minimum `npm` version: 1.0.00"
       - type: improved
         text: "SSL Certificates:"
       - type: improved
@@ -511,7 +544,8 @@ releases:
           SWC: `<sp-theme system="express" color="light"  scale="medium">`
           React: `<Theme system="express" scale="medium" color="light">`
 
-  - date: 2025-03-21
+  - version: 1.0.0
+    date: 2025-03-21
     changes:
       - type: new
         text: "A native Color Picker is available to add-ons via the [`showColorPicker()`](../../references/addonsdk/addonsdk-app.md#showcolorpicker) and [`hideColorPicker()`](../../references/addonsdk/addonsdk-app.md#hidecolorpicker) methods of the `addOnUiSdk.app` object."
@@ -522,12 +556,14 @@ releases:
       - type: new
         text: "A new version of the `@adobe/ccweb-add-on-sdk-types` package (v1.14.0) has been released for the CLI. Run `npm update` from the root of your add-on project to update to get the latest typings."
 
-  - date: 2025-03-07
+  - version: 1.0.0
+    date: 2025-03-07
     changes:
       - type: new
         text: "A new [How-to](../learn/how-to/index.md) section replaces the old Use Cases, expanding it to include more detailed guides on specific topics, like using Text, Color, or Geometry. Each guide includes a brief description, example code snippets, and links to relevant API references."
 
-  - date: 2025-03-06
+  - version: 1.0.0
+    date: 2025-03-06
     changes:
       - type: new
         text: "An [FAQ item](../support/faq.md#why-is-the-cli-failing-with-an-invalid-url-error-when-creating-a-new-add-on-on-windows) was added for a known issue found where the CLI is failing on Windows when running certain versions of Node.js. The [FAQ](../support/faq.md#why-is-the-cli-failing-with-an-invalid-url-error-when-creating-a-new-add-on-on-windows) provides a workaround for this issue."
@@ -541,7 +577,8 @@ releases:
       - type: new
         text: "**IMPORTANT:** The [`runPrintQualityCheck()`](../../references/addonsdk/app-document.md#runprintqualitycheck) is currently **_experimental only_** and should not be used in any add-ons you will be distributing until it has been declared stable. To use this method, you will first need to set the `experimentalApis` flag to `true` in the [`requirements`](../../references/manifest/index.md#requirements) section of the `manifest.json`."
 
-  - date: 2025-03-04
+  - version: 1.0.0
+    date: 2025-03-04
     changes:
       - type: changed
         text: "Stabilized the following HLAPI's:"
@@ -550,14 +587,16 @@ releases:
           The [fromPostscriptName()](../../references/document-sandbox/document-apis/classes/fonts.md#fromPostscriptName) API of [Fonts](../../references/document-sandbox/document-apis/classes/fonts.md) class.
           The [TextContentModel](../../references/document-sandbox/document-apis/classes/text-content-model.md) APIs like [`TextContentModel.characterStyleRanges`](../../references/document-sandbox/document-apis/classes/text-content-model.md#characterstyleranges). The [`experimentalApis`](../../references/manifest/index.md#requirements) flag is no longer required to use these APIs.
 
-  - date: 2025-03-03
+  - version: 1.0.0
+    date: 2025-03-03
     changes:
       - type: changed
         text: "The Per Element Metadata APIs have been stabilized. You can refer to the [AddOnData](../../references/document-sandbox/document-apis/classes/add-on-data.md) class for details. The [`experimentalApis`](../../references/manifest/index.md#requirements) flag is no longer required to use these APIs."
       - type: changed
         text: "The Selection Change Notification Events APIs have been stabilized. You can refer to the [Context](../../references/document-sandbox/document-apis/classes/context.md) class, which provides two methods: [`on()`](../../references/document-sandbox/document-apis/classes/context.md#on) and [`off()`](../../references/document-sandbox/document-apis/classes/context.md#off). These methods allow you to register and un-register notifications for selection changes and selection properties changes. The [`experimentalApis`](../../references/manifest/index.md#requirements) flag is no longer required to use these APIs."
 
-  - date: 2025-02-26
+  - version: 1.0.0
+    date: 2025-02-26
     changes:
       - type: new
         text: "Icon Size Requirement: The uploaded icon must be 144 px."
@@ -574,7 +613,8 @@ releases:
       - type: changed
         text: "Stabilized [`registerIframe()`](../../references/addonsdk/addonsdk-app.md#registeriframe) and [`openEditorPanel()`](../../references/addonsdk/app-ui.md#openeditorpanel) APIs. The [`experimentalApis`](../../references/manifest/index.md#requirements) flag is no longer required to utilize these APIs."
 
-  - date: 2025-02-17
+  - version: 1.0.0
+    date: 2025-02-17
     changes:
       - type: improved
         text: "Starting February 17, 2025: Listings will not be visible in the European Union unless trader information is provided."
@@ -587,19 +627,22 @@ releases:
       - type: fixed
         text: "Fixed the technical requirements for GIF; the maximum resolution is 1080px."
 
-  - date: 2025-01-27
+  - version: 1.0.0
+    date: 2025-01-27
     changes:
       - type: changed
         text: "Stabilized [`importPdf()`](../../references/addonsdk/app-document.md#importpdf) and [`importPresentation()`](../../references/addonsdk/app-document.md#importpresentation) APIs. The [`experimentalApis`](../../references/manifest/index.md#requirements) flag is no longer required to utilize these APIs."
 
-  - date: 2025-01-17
+  - version: 1.0.0
+    date: 2025-01-17
     changes:
       - type: new
         text: "A new [`Viewport`](../../references/document-sandbox/document-apis/classes/express-viewport.md) class has been added to the Document APIs. `Viewport` represents the canvas area currently visible on-screen."
       - type: new
         text: "A new API [`bringIntoView`](../../references/document-sandbox/document-apis/classes/express-viewport.md#bringIntoView) have been added which adjusts the viewport to make the node's bounds visible on-screen, assuming all bounds are within the artboard bounds."
 
-  - date: 2025-01-13
+  - version: 1.0.0
+    date: 2025-01-13
     changes:
       - type: new
         text: "Adds a new section in [Listing Your Add-on guidelines](../build/distribute/guidelines/general/listing.md) which describes how to [add trader details](../build/distribute/guidelines/general/listing.md#trader-details) in the publisher profile."
@@ -610,20 +653,23 @@ releases:
       - type: new
         text: "[Add trader details now.](https://express.adobe.com/add-ons?mode=submission)"
 
-  - date: 2024-11-04
+  - version: 1.0.0
+    date: 2024-11-04
     changes:
       - type: new
         text: "Adds a new [Cross-origin Isolation Handling](../build/advanced-topics/coi.md) page which describes an upcoming change to how Adobe Express enforces cross-origin isolation, and the impact it may have on current add-ons, as well as those currently in-development."
       - type: new
         text: "Updates the descriptions for the [`importPdf()`](../../references/addonsdk/app-document.md#importpdf) and [`importPresentation()`](../../references/addonsdk/app-document.md#importpresentation) functions to clarify that when used, the associated PDF or presentation file will be imported as a new Adobe Express document."
 
-  - date: 2024-10-08
+  - version: 1.0.0
+    date: 2024-10-08
     changes:
       - text: "Adds a brand new version of the [UX Guidelines](../build/design/ux-guidelines/introduction.md) for Adobe Express add-ons."
       - text: "Removes the experimental warnings for [`addAnimatedImage()`](../../references/addonsdk/app-document.md#addanimatedimage) since it is now stable."
       - text: "Adds the `author` property to [`MediaAttributes`](../../references/addonsdk/app-document.md#mediaattributes) to allow it to be used with the [`addAudio()`](../../references/addonsdk/app-document.md#addaudio) API."
 
-  - date: 2024-09-30
+  - version: 1.0.0
+    date: 2024-09-30
     changes:
       - type: new
         text: "Added many new **Text APIs** for improved text management."
@@ -648,7 +694,8 @@ releases:
       - type: deprecated
         text: "[`TextNode.text`](../../references/document-sandbox/document-apis/classes/text-node.md#text) is now deprecated; it is still working, but will be removed in a future update. Please use [`TextNode.fullContent.text`](../../references/document-sandbox/document-apis/classes/text-node.md#fullcontent) instead."
 
-  - date: 2024-09-24
+  - version: 1.0.0
+    date: 2024-09-24
     changes:
       - text: "Adds a new [`addAnimatedImage()`](../../references/addonsdk/app-document.md#addanimatedimage) method which can be used to add **animated GIF** images to the document (as long as they fit within certain [technical constraints](../../references/addonsdk/app-document.md#image-requirements))."
       - text: "Adds a new [`importPdf()`](../../references/addonsdk/app-document.md#importpdf) method which can be used to import a PDF as a new Adobe Express document."
@@ -657,29 +704,34 @@ releases:
       - text: "Adds all of the new methods mentioned above to the [How-to](../learn/how-to/index.md) section with example code snippets for each."
       - text: "**IMPORTANT:** The [`importPdf()`](../../references/addonsdk/app-document.md#importpdf) and [`importPresentation()`](../../references/addonsdk/app-document.md#importpresentation) methods are currently **_experimental only_** and should not be used in any add-ons you will be distributing until it has been declared stable. To use this method, you will first need to set the `experimentalApis` flag to `true` in the [`requirements`](../../references/manifest/index.md#requirements) section of the `manifest.json`."
 
-  - date: 2024-09-10
+  - version: 1.0.0
+    date: 2024-09-10
     changes:
       - text: "Added a new [`replaceMedia()`](../../references/document-sandbox/document-apis/classes/media-container-node.md#replacemedia) method to the `MediaContainerNode` class that can be used to replace existing media inline."
       - text: "Refactoring done to the [`Stroke`](../../references/document-sandbox/document-apis/interfaces/stroke.md) APIs."
 
-  - date: 2024-07-22
+  - version: 1.0.0
+    date: 2024-07-22
     changes:
       - text: "Added a new [`format`](../../references/addonsdk/app-ui.md#format) property to the `addOnUISdk.app.ui` object that reflects the format used to display dates, times, numbers, etc. in the user's environment. It supports a [`\"formatchange\"`](../../references/addonsdk/app-ui.md#formatchange) event triggered when the format changes—see an example in the [Locale, Supported Locales, and Format](../learn/how-to/theme-locale.md) section."
       - text: "Removed `mobile` and `app` as [`supportedDeviceClass`](../../references/manifest/index.md#requirementsappssupporteddeviceclass) values in the Manifest's `requirements.apps` object."
 
-  - date: 2024-05-28
+  - version: 1.0.0
+    date: 2024-05-28
     changes:
       - text: "Added a new _experimental_ [`openEditorPanel()`](../../references/addonsdk/app-ui.md#openeditorpanel) API to programmatically open and interact with the Editor panel. This method of the `addOnUISdk.app.ui` allows navigation to specific tabs and collections, as well as performing content searches. The [Constants](../../references/addonsdk/addonsdk-constants.md) page has been updated accordingly."
       - text: "Added a new [`Cross-Origin-Embedder-Policy`](../support/faq.md#how-do-i-prevent-my-iframe-content-from-being-blocked-due-to-cross-origin-issues) FAQ."
 
-  - date: 2024-05-21
+  - version: 1.0.0
+    date: 2024-05-21
     changes:
       - text: "The [Quickstart](hello-world.md) and [Distribute](../build/distribute/index.md) guides have been updated to reflect major UI/UX improvements for in-app workflows, particularly around distribution and listing management."
       - text: "The Add-ons tab is now active also in the Adobe Express home page, regardless of whether a project is open or not."
       - text: "A new section on Marketplace [rejections](../build/distribute/rejections.md) has been added, highlighting the most common problems found during the add-on review process and how to avoid them."
       - text: "The [Manifest Reference](../../references/manifest/index.md) has been updated with two new permission properties: `microphone` and `camera`."
 
-  - date: 2024-04-10
+  - version: 1.0.0
+    date: 2024-04-10
     changes:
       - text: "A new [`VisualNode`](../../references/document-sandbox/document-apis/classes/visual-node.md) class has been added to the Document APIs, and represents any node that can be visually perceived in the content."
       - text: "New Document APIs have been added:"
@@ -697,7 +749,8 @@ releases:
       - text: "The [Samples](../learn/samples.md) page has been updated to document the existing add-ons in the [`express-add-on-samples`](https://github.com/AdobeDocs/express-add-on-samples) repository, including a newly added [`audio-recording-addon`](../learn/samples.md#audio-recording-addon)."
       - text: "The [Common Use Cases](../learn/how-to/index.md) section has been refactored as a sub-menu, grouping similar topics into individual pages. A new [Login and Logout flows](../learn/how-to/oauth2.md#login-and-logout-flows) section has been added. Other minor fixes and improvements have been made to the documentation."
 
-  - date: 2024-03-19
+  - version: 1.0.0
+    date: 2024-03-19
     changes:
       - text: "Support for Ps and Ai files to be added to the page via the [`addImage()`](../../references/addonsdk/app-document.md#addimage) method. (Note: there were no changes to the drag-n-drop APIs)."
       - text: "Adds new `MediaAttributes` parameter to the [`addImage()`](../../references/addonsdk/app-document.md#addimage) method for Ps/Ai file types to pass media attributes like `title`."
@@ -705,13 +758,15 @@ releases:
       - text: "Adds new [`VideoResolution`](../../references/addonsdk/addonsdk-constants.md) constant to set video resolution options."
       - text: "Adds [`registerIframe()`](../../references/addonsdk/addonsdk-app.md#registeriframe) method and [`unregisterIframe`](../../references/addonsdk/addonsdk-app.md#unregisteriframe-type-definition) type definition with example usage. **NOTE:** These APIs are currently experimental."
 
-  - date: 2024-03-08
+  - version: 1.0.0
+    date: 2024-03-08
     changes:
       - text: "[`getPagesMetadata()`](../../references/addonsdk/app-document.md#getpagesmetadata), [`startPremiumUpgradeIfFreeUser`](../../references/addonsdk/addonsdk-app.md#startpremiumupgradeiffreeuser) and [`isPremiumUser`](../../references/addonsdk/app-current-user.md#ispremiumuser) have been moved to stable and no longer require the `experimentalApis` flag to be set."
       - text: "New examples have been added to the [use cases guide](../learn/how-to/premium-content.md) for handling premium content."
       - text: "A new video has been added to the [grids tutorial](../learn/how-to/tutorials/grids-addon.md) to help guide developers in building the grids add-on."
 
-  - date: 2024-02-21
+  - version: 1.0.0
+    date: 2024-02-21
     changes:
       - text: |
           New support for [monetization details](../build/distribute/public-dist.md#step-8-enter-the-monetization-details) has been added to the public distribution flow and allows you to [provide details around monetization options](../build/distribute/public-dist.md#step-8-enter-the-monetization-details) your add-on supports. A selection will now be required when you submit a new add-on to the marketplace or update an existing one. The options include _free_, _one-time payment_, _recurring subscription_, _micro-transactions_, and _other_.
@@ -720,11 +775,13 @@ releases:
       - text: "The first phase of add-on analytics support has been released, and allows developers to [download insights data](../build/distribute/public-dist.md#post-submission-details-and-insights) for their published add-ons via the [Download insights](../build/distribute/public-dist.md#post-submission-details-and-insights) button in the in-app distribution modal."
       - text: "A new [Concepts guide](../learn/platform-concepts/document-api.md) was added to the [Document APIs](../../references/document-sandbox/document-apis/index.md) section to provide a deep-dive into the architecture and key elements of the Adobe Express Document Object Model (DOM)."
 
-  - date: 2024-02-14
+  - version: 1.0.0
+    date: 2024-02-14
     changes:
       - text: "A new `id` accessor has been added to the [`BaseNode`](../../references/document-sandbox/document-apis/classes/base-node.md) class in the Document APIs and is inherited by all classes that extend it. The `id` represents a unique identifier that stays the same when the file is closed and reopened, or if the node is moved to a different part of the document."
 
-  - date: 2024-02-07
+  - version: 1.0.0
+    date: 2024-02-07
     changes:
       - text: "A new [`createPath`](../../references/document-sandbox/document-apis/classes/editor.md#createpath) method is now available for allowing you to create a path with the Document APIs."
       - text: "Updates descriptions in various methods and classes in the [Document APIs](../../references/document-sandbox/document-apis/index.md)."
@@ -732,17 +789,19 @@ releases:
       - text: "Updates to the [Using Adobe Spectrum tutorial](../learn/how-to/tutorials/spectrum-workshop/index.md) with additional details on [why you should use Spectrum CSS variables](../learn/how-to/tutorials/spectrum-workshop/part3.md#styling-with-spectrum-css) to style your add-ons, and [additional helpful guidelines for locating and using them](../learn/how-to/tutorials/spectrum-workshop/part3.md#layout-and-typography-styling)."
       - text: "The table of contents in each Document API class/interface/constant has been removed since it was a duplicate of the right side navigation menu."
 
-  - date: 2024-01-31
+  - version: 1.0.0
+    date: 2024-01-31
     changes:
       - text: "Added a new tutorial - [Building UIs using Adobe's Spectrum Design System](../learn/how-to/tutorials/spectrum-workshop/index.md)."
 
-  - date: 2024-01-09
+  - version: 1.0.0
+    date: 2024-01-09
     changes:
-      - type: "new experimental apis"
+      - type: new
         text: "[`startPremiumUpgradeIfFreeUser()`](../../references/addonsdk/addonsdk-app.md#startpremiumupgradeiffreeuser) experimental API has been added to the [addOnUISdk.app](../../references/addonsdk/addonsdk-app.md) object to display the in-app monetization upgrade flow and returns a value indicating whether the user upgraded to premium or not."
-      - type: "new experimental apis"
+      - type: new
         text: "[`isPremiumUser()`](../../references/addonsdk/app-current-user.md#ispremiumuser) experimental API has been added to the [addOnUISdk.app.currentUser](../../references/addonsdk/app-current-user.md) object to determine if the current user is a premium or free user."
-      - type: "new experimental apis"
+      - type: new
         text: "**IMPORTANT:** The above new APIs are currently **experimental only** and should not be used in any add-ons you will be distributing until declared stable. To use these APIs, you will first need to set the `experimentalApis` flag to `true` in the [`requirements`](../../references/manifest/index.md#requirements) section of the `manifest.json`."
       - type: improved
         text: "A new [`PdfRenditionOptions`](../../references/addonsdk/app-document.md#pdfrenditionoptions) object is now available to be used with the the [`createRenditions()` export API](../../references/addonsdk/app-document.md#createrenditions) and allows a user to specify an optional [bleed](../../references/addonsdk/app-document.md#bleed) object (for printing)."
@@ -751,7 +810,8 @@ releases:
       - type: improved
         text: "Updated the [FAQ](../support/faq.md#what-mime-type-is-returned-from-a-pdf-that-was-exported-with-the-createrenditions-method) regarding the mime type for exported PDF files. It will now return `application/pdf` (as opposed to `text/plain` from an earlier update)."
 
-  - date: 2023-12-07
+  - version: 1.0.0
+    date: 2023-12-07
     changes:
       - type: breaking
         text: "Some items in the following list of changes may have been mentioned in recent updates but are being listed in this summary again to serve as a reminder."
@@ -886,7 +946,8 @@ releases:
         text: "New tables have been added to the [Communication API reference](../../references/document-sandbox/communication/index.md) denoting the [supported](../../references/document-sandbox/communication/index.md#supported-data-types) and [unsupported data types](../../references/document-sandbox/communication/index.md#unsupported-data-types) that can be used across the [Communication API](../../references/document-sandbox/communication/index.md) layer."
       - text: "**BREAKING NEWS:** The [Adobe Express Document Sandbox](../../references/document-sandbox/index.md) and all associated APIs have been deemed stable, and **no longer require the `experimentalApis` flag**. As a result, some breaking changes with these experimental APIs were introduced before deeming them stable, and they are summarized below. Please read them thoroughly and update your in-development add-ons as needed. If you run into any issues, please reach out to us on our [Adobe Express Add-on Developer’s Discord channel](http://discord.gg/nc3QDyFeb4) for help."
 
-  - date: 2023-12-04
+  - version: 1.0.0
+    date: 2023-12-04
     changes:
       - type: improved
         text: "The [Document API's](../../references/document-sandbox/document-apis/index.md) were updated to add a new [`ColorUtils`](../../references/document-sandbox/document-apis/classes/color-utils.md) class, which replaces the previous `utils` module that was used as a color helper with a more enhanced utlility. If you've used the old `utils` module in your add-ons, it will require you to update them to use the new named import of `colorUtils` instead of `utils`. Color creation should now be done using the new [`colorUtils` module](../../references/document-sandbox/document-apis/classes/color-utils.md). An example of the old way and new way to create a color are shown below for reference:"
@@ -934,7 +995,8 @@ releases:
       - type: improved
         text: "Removed NPS survey."
 
-  - date: 2023-11-30
+  - version: 1.0.0
+    date: 2023-11-30
     changes:
       - type: improved
         text: "Adds support to the [Add-on UI SDK](../../references/addonsdk/index.md) for retrieving the [document id](../../references/addonsdk/app-document.md#id) and [title](../../references/addonsdk/app-document.md#title), as well as the ability for the add-on to be notified of the [associated events](../../references/addonsdk/addonsdk-app.md#events)."
@@ -985,7 +1047,8 @@ releases:
       - type: improved
         text: "**IMPORTANT:** The old import names will continue to be supported for a period of time to allow developers to migrate to the new import names, but we encourage you to update as soon as possible to avoid any future issues."
 
-  - date: 2023-11-28
+  - version: 1.0.0
+    date: 2023-11-28
     changes:
       - type: improved
         text: "The [Web API's in the Document Sandbox Reference](../../references/document-sandbox/web/index.md) were updated to remove the timer methods which are no longer supported (ie: `setTimeout()`, `clearTimeout` and `setInterval()`, `clearInterval`)."
@@ -1027,7 +1090,8 @@ releases:
       - type: improved
         text: "Adds `setRotationInParent` method"
 
-  - date: 2023-11-27
+  - version: 1.0.0
+    date: 2023-11-27
     changes:
       - text: "Updated [Document API references](../../references/document-sandbox/document-apis/index.md) to include:"
       - text: "[ComplexShapeNode class](../../references/document-sandbox/document-apis/classes/complex-shape-node.md)"
@@ -1035,28 +1099,33 @@ releases:
       - text: "[IStrokableNode interface](../../references/document-sandbox/document-apis/interfaces/i-strokable-node.md)"
       - text: "[FillRule constant](../../references/document-sandbox/document-apis/enumerations/fill-rule.md)"
 
-  - date: 2023-11-6
+  - version: 1.0.0
+    date: 2023-11-06
     changes:
       - text: "Added a [new tutorial section](../learn/how-to/tutorials/index.md) to the Getting Started guides, including a new [\"Building your first add-on with the Document API\" tutorial](../learn/how-to/tutorials/grids-addon.md) by Davide Barranca."
       - text: "Updated the naming conventions from Script Runtime to Document Sandbox and Editor APIs to Adobe Express Document APIs. The Document Sandbox now includes the Communication APIs, Web APIs and the Document APIs."
       - text: "Updated sample code snippets to use the `addOnUISdk` import name (vs `AddOnUISDK`) similar to what's generated in the templates for consistency."
 
-  - date: 2023-10-26
+  - version: 1.0.0
+    date: 2023-10-26
     changes:
       - type: improved
         text: "New questions and answers added to the FAQ regarding Adobe's use of add-on data, where to file feature requests and more."
 
-  - date: 2023-10-10
+  - version: 1.0.0
+    date: 2023-10-10
     changes:
       - type: improved
         text: "Updates to the [OAuth APIs](../../references/addonsdk/app-oauth.md) to allow for a new optional `windowSize` parameter to be specified in the [`AuthorizationRequest`](../../references/addonsdk/app-oauth.md#authorizationrequest) object and the [`AuthorizeWithOwnRedirectRequest`](../../references/addonsdk/app-oauth.md#authorizewithownredirectrequest) to set the desired size of the authorization window."
 
-  - date: 2023-10-09
+  - version: 1.0.0
+    date: 2023-10-09
     changes:
       - type: improved
         text: "Published new [Guidelines and requirements section](../build/distribute/guidelines/index.md); including [General guidelines](../build/distribute/guidelines/general/index.md), [Developer brand guidelines](../build/distribute/guidelines/index.md), [Monetization guidelines](../build/distribute/guidelines/monetization.md) and [Generative AI guidelines](../build/distribute/guidelines/genai/index.md)."
 
-  - date: 2023-10-03
+  - version: 1.0.0
+    date: 2023-10-03
     changes:
       - type: improved
         text: "New versions of the CLI packages:"
@@ -1089,7 +1158,8 @@ releases:
       - type: improved
         text: "Updated [Getting Started guides](./changelog.md) documentation and screenshots to reflect the **new Add-on Launchpad panel update** to the new **two-tab view** for \"Discover\" and \"Your Add-ons\"."
 
-  - date: 2023-09-26
+  - version: 1.0.0
+    date: 2023-09-26
     changes:
       - type: removed
         text: "Removed the experimental APIs notes/warnings around the **Audio APIs and User APIs** since they **are now stable**."
@@ -1098,7 +1168,8 @@ releases:
       - type: improved
         text: "Updated the Express add-ons [introduction video](https://developer.adobe.com/express/add-ons/docs/guides/) with a newly created version."
 
-  - date: 2023-09-25
+  - version: 1.0.0
+    date: 2023-09-25
     changes:
       - type: improved
         text: "The [Editor API references](https://developer.adobe.com/express-add-on-apis/docs/api/classes/Editor/) have been updated with additional descriptions and details as well as some new and modified APIs:"
@@ -1111,7 +1182,8 @@ releases:
       - type: improved
         text: "If you're using the experimental Document Sandbox APIs in any add-ons currently, we encourage you to check the specific methods and objects you're using in these [updated references](https://developer.adobe.com/express-add-on-apis/docs/api/classes/Editor/) to discover anything new or changed."
 
-  - date: 2023-09-19
+  - version: 1.0.0
+    date: 2023-09-19
     changes:
       - type: new
         text: "New [iframe Sandbox Context guide](../learn/platform-concepts/context.md) with details on the new `subdomain` support and CORS handling."
@@ -1133,12 +1205,14 @@ releases:
       - type: improved
         text: "[FAQ update](../support/faq.md) for [`SharedArrayBuffer`](../support/faq.md#is-sharedarraybuffer-supported)."
 
-  - date: 2023-09-12
+  - version: 1.0.0
+    date: 2023-09-12
     changes:
       - type: improved
         text: "Added supported file types for import and export to the [FAQ](../support/faq.md)."
 
-  - date: 2023-09-07
+  - version: 1.0.0
+    date: 2023-09-07
     changes:
       - type: improved
         text: |
@@ -1158,7 +1232,8 @@ releases:
       - type: improved
         text: "Updated the [FAQ](../support/faq.md) with details on Experimental APIs and suppported file types for exported content."
 
-  - date: 2023-09-05
+  - version: 1.0.0
+    date: 2023-09-05
     changes:
       - type: new
         text: "Added new **Audio API** documentation. You can now import audio to the current Adobe Express document in two different methods:"
@@ -1169,7 +1244,8 @@ releases:
       - type: new
         text: "Please note, in both cases, the `MediaAttributes` object is required for audio content, but optional for video and image content. A new code sample will be supplied in the near future, but in the meantime, please refer to the example usage snippets provided in the [SDK Reference](https://developer.adobe.com/express/add-ons/docs/references/addonsdk/app-document/#addaudio) and [Implementing Common Use Cases Guide](https://developer.adobe.com/express/add-ons/docs/guides/develop/)."
 
-  - date: 2023-08-31
+  - version: 1.0.0
+    date: 2023-08-31
     changes:
       - type: new
         text: "Added new code sample to demonstrate how to use SWC-React and set theme properties in add-ons called **swc-react-theme-sampler** to the [Code Samples](https://developer.adobe.com/express/add-ons/docs/samples/#swc-react-theme-sampler)."
@@ -1178,13 +1254,15 @@ releases:
       - type: fixed
         text: "Fixed bug in the [locale](../../references/addonsdk/app-ui.md) example."
 
-  - date: 2023-08-29
+  - version: 1.0.0
+    date: 2023-08-29
     changes:
       - text: "Added [`currentUser` API](../learn/how-to/user-info.md) details and usage example to the [SDK References](https://developer.adobe.com/express/add-ons/docs/references/addonsdk/) and [Implementing Common Use Cases Guide](../learn/how-to/index.md)."
       - text: "Added a new [licensed-addon code sample](../learn/samples.md#licensed-addon) to illustrate how to implement monetization by leveraging the current userid."
       - text: "Added [`devFlags` API](../../references/addonsdk/app-dev-flags.md) details, which can be used to simulate certain behavior during development."
 
-  - date: 2023-08-17
+  - version: 1.0.0
+    date: 2023-08-17
     changes:
       - type: fixed
         text: "There's currently a bug where `addArtboard` could crash the application or corrupt the document if there's no `fill` specified on the artboard. _Please ensure you always add a fill in the same frame as the artboard creation until this issue is resolved_. Also note, when this bug is fixed, the `ArtboardNode` will accept a single `fill` object, rather than an `ItemList` of `fill`(s)."
@@ -1195,7 +1273,8 @@ releases:
       - type: improved
         text: "Premium Content handling details have been added to the [Implementing Common Use Cases Guide](../learn/how-to/premium-content.md). Note the warning for ensuring that you include the specified `permissions` in the [`manifest.json`](../../references/manifest/index.md#entrypointspermissionssandbox) to `allow-popups` and `allow-popups-to-escape-sandbox` to ensure the pricing page can be loaded when needed (and note the addition of the `renditionPreview` flag in the [`requirements`](../../references/manifest/index.md#requirements) of the manifest when you want to allow premium content to be previewed)."
 
-  - date: 2023-08-09
+  - version: 1.0.0
+    date: 2023-08-09
     changes:
       - type: new
         text: "Added new [references section](../../references/document-sandbox/index.md) for the document sandbox APIs."
@@ -1247,14 +1326,16 @@ releases:
         text: "Typings & Typescript"
         list: "Typings and samples showing how to use Typescript will be available in a future release."
 
-  - date: 2023-08-01
+  - version: 1.0.0
+    date: 2023-08-01
     changes:
       - type: new
         text: "Added new properties to the manifest reference for `renditionPreview` in the [`requirements`](../../references/manifest/index.md#requirements) section, and the `script` property to the [`entryPoints`](../../references/manifest/index.md#entrypoints) section to support the new experimental [document sandbox APIs](../../references/document-sandbox/index.md)."
       - type: new
         text: "Added [`DisableDragToDocument`](../../references/addonsdk/addonsdk-app.md#disabledragtodocument-type-definition) and [`dropCancelReason`](../../references/addonsdk/addonsdk-app.md#dragendeventdata) support to the [`addonsdk.app`](../../references/addonsdk/addonsdk-app.md) reference."
 
-  - date: 2023-07-11
+  - version: 1.0.0
+    date: 2023-07-11
     changes:
       - type: new
         text: "[UX Guidelines](../build/design/ux-guidelines/introduction.md) are now available!"
@@ -1267,7 +1348,8 @@ releases:
       - type: new
         text: "CORS / COEP header handling added to the [CORS guide](../learn/platform-concepts/context.md#cors--coep-handling)"
 
-  - date: 2023-06-08
+  - version: 1.0.0
+    date: 2023-06-08
     changes:
       - type: new
         text: "Initial release for the beta version of Adobe Express."

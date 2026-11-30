@@ -41,6 +41,8 @@
     "devex:generate-sidebar": "node scripts/update-config.js",
     "devex:build-api-reference": "npm run devex:sync-docs && npm run devex:eds-sanitize && npm run devex:generate-sidebar",
     "devex:generate-rss": "node scripts/generate-feed.js",
-    "devex:generate-changelog-data": "node scripts/generate-changelog-data.js"
+    "devex:generate-changelog-data": "node scripts/generate-changelog-data.js",
+    "devex:validate-changelog": "node scripts/validate-changelog.js",
+    "prepare": "git config core.hooksPath .githooks || exit 0"
   }
 }

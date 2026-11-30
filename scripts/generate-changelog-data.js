@@ -2,8 +2,8 @@ const fs = require("node:fs");
 const path = require("path");
 
 const ROOT_DIR = path.resolve(__dirname, "..");
-const INPUT_MD_FILE = path.join(ROOT_DIR, "src", "pages", "guides", "getting-started", "changelog.md");
-const OUTPUT_DATA_FILE = path.join(ROOT_DIR, "src", "pages", "changelog-data.yml");
+const INPUT_MD_FILE = path.join(ROOT_DIR, "src/pages/guides/getting-started/changelog.md");
+const OUTPUT_DATA_FILE = path.join(ROOT_DIR, "src/pages/changelog-data.yaml");
 
 /**
  * Removes common leading whitespace indentation from lines.
@@ -50,7 +50,7 @@ function normalizeType(type) {
   if (!type) return null;
   const t = type.trim();
   const lower = t.toLowerCase();
-  if (lower === "added" || lower === "new") return "new";
+  if (lower.startsWith("new") || lower === "added") return "new";
   if (lower === "updated" || lower === "improved" || lower === "update" || lower === "updates" || lower === "additional updates") return "improved";
   if (lower === "fixed" || lower === "bugs and fixes") return "fixed";
   if (lower === "deprecated") return "deprecated";
@@ -167,7 +167,8 @@ function parseChangelogMarkdown(content) {
     if (releaseHeaderMatch) {
       flushRelease();
       const version = releaseHeaderMatch[1] ? releaseHeaderMatch[1].trim().replace(/^v/i, "") : undefined;
-      const date = releaseHeaderMatch[2];
+      const rawDate = releaseHeaderMatch[2];
+      const date = rawDate.split("-").map((part, idx) => (idx > 0 ? part.padStart(2, "0") : part)).join("-");
       currentRelease = {
         ...(version ? { version } : {}),
         date,
