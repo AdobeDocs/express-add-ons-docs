@@ -7,7 +7,7 @@ on:
 
 jobs:
   validate-changelog:
-    name: Validate changelog-data.yml
+    name: Validate changelog-data.yaml
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -21,7 +21,7 @@ jobs:
         env:
           BASE_REF: ${{ github.base_ref }}
         run: |
-          git diff --name-only "origin/${BASE_REF}...HEAD" | grep -E '^(src/pages/(changelog-data\.yml|changelog-settings\.yaml)|scripts/validate-changelog\.js|\.github/workflows/validate-changelog\.yml)$' \
+          git diff --name-only "origin/${BASE_REF}...HEAD" | grep -E '^(src/pages/changelog-data\.ya?ml|scripts/validate-changelog\.js|\.github/workflows/validate-changelog\.yml)$' \
             && echo "changed=true" >> $GITHUB_OUTPUT \
             || echo "changed=false" >> $GITHUB_OUTPUT
 
@@ -31,6 +31,6 @@ jobs:
         with:
           node-version: "24"
 
-      - name: Validate changelog-data.yml
+      - name: Validate changelog-data.yaml
         if: github.event_name == 'workflow_dispatch' || steps.changes.outputs.changed == 'true'
         run: node scripts/validate-changelog.js

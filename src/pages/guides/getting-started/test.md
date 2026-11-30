@@ -1,1 +1,1 @@
-<Changelog content="../../changelog-data.yml" />
+<Changelog content="../../changelog-data.yaml" />
