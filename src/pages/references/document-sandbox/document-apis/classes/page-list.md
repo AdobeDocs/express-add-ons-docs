@@ -135,6 +135,11 @@ exactly once per page.
 Use an `async` callback (or return a promise) so `visitPages` waits for all `await` work on each page before
 moving on. Do not start async work without awaiting it as it may make the page inactive before your edits run.
 
+If the user cancels the visit or your `callback` throws, the document edits made by your callbacks on all pages
+are reverted. A completed visit is a single undo step. The edits cannot be reverted if the document is edited
+outside the `callback` while the visit is running (for example, by the user or from your add-on's UI), or if
+another `visitPages` call runs at the same time, so always `await` a `visitPages` call before starting another.
+
 #### Parameters
 
 | Parameter | Type | Description |
@@ -172,7 +177,8 @@ await pages.visitPages([...pages], async (page) => {
 
 If the user cancels the visit via the progress dialog, rejects with an error where
      `err.name === constants.ErrorNames.userCancelled`. All other rejections originate from the
-     developer callback or an internal failure.
+     developer callback or an internal failure. In both cases, the visit's document edits are reverted, except
+     in the cases described above.
 
 <HorizontalLine />
 

@@ -172,7 +172,7 @@ Large Document Support will be introduced in a phased manner, over a **seven-mon
 
 The milestone dates above are planning targets and may shift as the rollout proceeds. Treat the _sequence_ and the _actions_ as stable; confirm exact dates against the latest announcements before planning around a specific deadline.
 
-![Large Document Support rollout phases](./images/LDS-timeline-p2.png)
+![Large Document Support rollout phases](./images/LDS-timeline-p2a.png)
 
 | Phase  | Target             | What happens on the platform                                                                                                                                                | What it means for you                                                                                                                                                         |
 | :----- | :----------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

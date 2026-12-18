@@ -100,12 +100,6 @@ PageNode.artboards
 get allDescendants(): Readonly<Iterable<VisualNode>>;
 ```
 
-**`Experimental`**
-
-<InlineAlert slots="text" variant="warning"/>
-
-**IMPORTANT:** This is currently **_experimental only_** and should not be used in any add-ons you will be distributing until it has been declared stable. To use it, you will first need to set the `experimentalApis` flag to `true` in the [`requirements`](../../../manifest/index.md#requirements) section of the `manifest.json`.
-
 Helper to recursively traverse *all* the exposed scenegraph content within the subtree of this node.
 Every container node and every leaf node will be visited via a pre-order tree traversal.
 Although once called the list of direct descendants is static, changes to further descendants may appear while
@@ -127,12 +121,6 @@ Warning: Processing text content via this API can be error-prone. Use [VisualNod
 ```ts
 get allTextContent(): Readonly<Iterable<TextContent>>;
 ```
-
-**`Experimental`**
-
-<InlineAlert slots="text" variant="warning"/>
-
-**IMPORTANT:** This is currently **_experimental only_** and should not be used in any add-ons you will be distributing until it has been declared stable. To use it, you will first need to set the `experimentalApis` flag to `true` in the [`requirements`](../../../manifest/index.md#requirements) section of the `manifest.json`.
 
 Helper to process all text content that is found as part of or within this node. This can be hard to do correctly
 via manual tree traversal since multiple [ThreadedTextNode](threaded-text-node.md) can share a single [TextContentModel](text-content-model.md).
@@ -368,12 +356,6 @@ set name(name): void;
 ```ts
 hasDescendant(node): boolean;
 ```
-
-**`Experimental`**
-
-<InlineAlert slots="text" variant="warning"/>
-
-**IMPORTANT:** This is currently **_experimental only_** and should not be used in any add-ons you will be distributing until it has been declared stable. To use it, you will first need to set the `experimentalApis` flag to `true` in the [`requirements`](../../../manifest/index.md#requirements) section of the `manifest.json`.
 
 Returns true if the given node is part of this page's visual content (i.e. within its subtree).
 

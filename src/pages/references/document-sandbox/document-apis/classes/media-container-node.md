@@ -207,12 +207,6 @@ The children of a Node are always other Node classes (never the more minimal Bas
 get allDescendants(): Readonly<Iterable<Node>>;
 ```
 
-**`Experimental`**
-
-<InlineAlert slots="text" variant="warning"/>
-
-**IMPORTANT:** This is currently **_experimental only_** and should not be used in any add-ons you will be distributing until it has been declared stable. To use it, you will first need to set the `experimentalApis` flag to `true` in the [`requirements`](../../../manifest/index.md#requirements) section of the `manifest.json`.
-
 Helper to recursively traverse *all* the exposed scenegraph content within the subtree of this node.
 Every container node and every leaf node will be visited via a pre-order tree traversal.
 Although once called the list of direct descendants is static, changes to further descendants may appear while
@@ -506,12 +500,6 @@ meaningful comparison or conversion between the bounds or coordinate spaces of s
 get allTextContent(): Readonly<Iterable<TextContent>>;
 ```
 
-**`Experimental`**
-
-<InlineAlert slots="text" variant="warning"/>
-
-**IMPORTANT:** This is currently **_experimental only_** and should not be used in any add-ons you will be distributing until it has been declared stable. To use it, you will first need to set the `experimentalApis` flag to `true` in the [`requirements`](../../../manifest/index.md#requirements) section of the `manifest.json`.
-
 Helper to process all text content that is found as part of or within this node. This can be hard to do correctly
 via manual tree traversal since multiple [ThreadedTextNode](threaded-text-node.md) can share a single [TextContentModel](text-content-model.md).
 
@@ -652,12 +640,6 @@ Crop settings are not preserved.
 replaceMediaWithEditedImage(blob, options): Promise<void>;
 ```
 
-**`Experimental`**
-
-<InlineAlert slots="text" variant="warning"/>
-
-**IMPORTANT:** This is currently **_experimental only_** and should not be used in any add-ons you will be distributing until it has been declared stable. To use it, you will first need to set the `experimentalApis` flag to `true` in the [`requirements`](../../../manifest/index.md#requirements) section of the `manifest.json`.
-
 Replace the current media with an edited version of the same media while preserving existing filter effects,
 per-element metadata, and asset provenance.
 
@@ -667,7 +649,7 @@ recolored, or upscaled variant) rather than a completely unrelated image.
 The original per-element metadata (i.e., node.addOnData) and provenance (including attribution IDs, author
 information, source information such as Adobe Stock) are preserved.
 
-If the new image has the same aspect ratio as the original, the previous image’s crop settings
+If the new image has the same aspect ratio as the original, the previous image's crop settings
 remain unchanged.
 
 #### Parameters
@@ -675,11 +657,15 @@ remain unchanged.
 | Parameter | Type | Description |
 | ------ | ------ | ------ |
 | `blob` | `Blob` | A blob containing the transformed bitmap derived from the current media. |
-| `options` | [`ReplaceMediaWithEditedImageOptions`](../interfaces/replace-media-with-edited-image-options.md) | - |
+| `options` | [`ReplaceMediaWithEditedImageOptions`](../interfaces/replace-media-with-edited-image-options.md) | Options controlling how the media is replaced. |
 
 #### Returns
 
 `Promise`&lt;`void`&gt;
+
+#### Throws
+
+If the current media is not a bitmap image.
 
 #### Throws
 
@@ -836,12 +822,6 @@ The node must be attached to a page as the copy will be added as a sibling.
 hasDescendant(node): boolean;
 ```
 
-**`Experimental`**
-
-<InlineAlert slots="text" variant="warning"/>
-
-**IMPORTANT:** This is currently **_experimental only_** and should not be used in any add-ons you will be distributing until it has been declared stable. To use it, you will first need to set the `experimentalApis` flag to `true` in the [`requirements`](../../../manifest/index.md#requirements) section of the `manifest.json`.
-
 Returns true if the given node is a descendant (i.e. within the subtree) of this node.
 Returns false if passed `this` itself, as a node is not inside its own subtree.
 
@@ -893,12 +873,6 @@ another (the target node need not be an ancestor of this node, nor vice versa).
 ```ts
 createRendition(options?): Promise<CreateRenditionResult>;
 ```
-
-**`Experimental`**
-
-<InlineAlert slots="text" variant="warning"/>
-
-**IMPORTANT:** This is currently **_experimental only_** and should not be used in any add-ons you will be distributing until it has been declared stable. To use it, you will first need to set the `experimentalApis` flag to `true` in the [`requirements`](../../../manifest/index.md#requirements) section of the `manifest.json`.
 
 Generates a rendition of this node and its descendants.
 
