@@ -43,12 +43,6 @@ ProxyLiveObject.constructor
 get id(): string;
 ```
 
-**`Experimental`**
-
-<InlineAlert slots="text" variant="warning"/>
-
-**IMPORTANT:** This is currently **_experimental only_** and should not be used in any add-ons you will be distributing until it has been declared stable. To use it, you will first need to set the `experimentalApis` flag to `true` in the [`requirements`](../../../manifest/index.md#requirements) section of the `manifest.json`.
-
 A unique identifier for this node that stays the same when the file is closed & reopened, or if the node is
 moved to a different part of the document.
 
@@ -189,12 +183,6 @@ if applying an ordered-list style when the text contains fonts that are unavaila
 appendText(newText): void;
 ```
 
-**`Experimental`**
-
-<InlineAlert slots="text" variant="warning"/>
-
-**IMPORTANT:** This is currently **_experimental only_** and should not be used in any add-ons you will be distributing until it has been declared stable. To use it, you will first need to set the `experimentalApis` flag to `true` in the [`requirements`](../../../manifest/index.md#requirements) section of the `manifest.json`.
-
 Appends a new text string to the end of the text content.
 
 #### Parameters
@@ -221,12 +209,6 @@ insertText(
    index, 
    style?): void;
 ```
-
-**`Experimental`**
-
-<InlineAlert slots="text" variant="warning"/>
-
-**IMPORTANT:** This is currently **_experimental only_** and should not be used in any add-ons you will be distributing until it has been declared stable. To use it, you will first need to set the `experimentalApis` flag to `true` in the [`requirements`](../../../manifest/index.md#requirements) section of the `manifest.json`.
 
 Inserts a new text string into the text content at the specified index.
 
@@ -257,12 +239,6 @@ replaceText(
    style?): void;
 ```
 
-**`Experimental`**
-
-<InlineAlert slots="text" variant="warning"/>
-
-**IMPORTANT:** This is currently **_experimental only_** and should not be used in any add-ons you will be distributing until it has been declared stable. To use it, you will first need to set the `experimentalApis` flag to `true` in the [`requirements`](../../../manifest/index.md#requirements) section of the `manifest.json`.
-
 Replaces a range of text with a new text string.
 
 #### Parameters
@@ -288,12 +264,6 @@ if the existing text contains fonts unavailable to the current user. See [hasUna
 ```ts
 deleteText(range): void;
 ```
-
-**`Experimental`**
-
-<InlineAlert slots="text" variant="warning"/>
-
-**IMPORTANT:** This is currently **_experimental only_** and should not be used in any add-ons you will be distributing until it has been declared stable. To use it, you will first need to set the `experimentalApis` flag to `true` in the [`requirements`](../../../manifest/index.md#requirements) section of the `manifest.json`.
 
 Deletes a range of text from the content.
 
@@ -373,12 +343,6 @@ if applying an ordered-list style when the text contains fonts that are unavaila
 ```ts
 hasUnavailableFonts(): boolean;
 ```
-
-**`Experimental`**
-
-<InlineAlert slots="text" variant="warning"/>
-
-**IMPORTANT:** This is currently **_experimental only_** and should not be used in any add-ons you will be distributing until it has been declared stable. To use it, you will first need to set the `experimentalApis` flag to `true` in the [`requirements`](../../../manifest/index.md#requirements) section of the `manifest.json`.
 
 Returns true if this text contains any fonts unavailable to the current user.
 Currently, if any unavailable fonts are present, the text content cannot be modified and

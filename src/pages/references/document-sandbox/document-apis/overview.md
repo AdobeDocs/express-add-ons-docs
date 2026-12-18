@@ -22,9 +22,9 @@ hideEditInGitHub: true
 | [ResizeBehavior](enumerations/resize-behavior.md) | An enum for controlling the behavior of [Node.resize](classes/node.md#resize). |
 | [ParagraphListType](enumerations/paragraph-list-type.md) | Indicates list type: see [UnorderedListStyleInput](interfaces/unordered-list-style-input.md) and [OrderedListStyleInput](interfaces/ordered-list-style-input.md). |
 | [OrderedListNumbering](enumerations/ordered-list-numbering.md) | Numbering types used to display ordered lists: 1, A, a, I, i 01, 001. |
-| [TextStyleSource](enumerations/text-style-source.md) | **Experimental** |
+| [TextStyleSource](enumerations/text-style-source.md) | Indicates which existing text to match the style of when inserting new text or replacing text. |
 | [VisualEffectType](enumerations/visual-effect-type.md) | Visual effects that can be applied to a text node. |
-| [CreateRenditionFormat](enumerations/create-rendition-format.md) | **Experimental** |
+| [CreateRenditionFormat](enumerations/create-rendition-format.md) | The format of the rendition output. |
 | [SceneNodeType](enumerations/scene-node-type.md) | **Experimental** |
 | [BlendMode](enumerations/blend-mode.md) | **Experimental** |
 | [StrokePosition](enumerations/stroke-position.md) | **Experimental** |
@@ -44,7 +44,7 @@ hideEditInGitHub: true
 | [ArtboardList](classes/artboard-list.md) | ArtboardList represents an ordered list of ArtboardNodes, which are the children of one [PageNode](classes/page-node.md). If multiple artboards are present, each represents a keyframe "scene" in the page's animation timeline. |
 | [ArtboardNode](classes/artboard-node.md) | An ArtboardNode represents the topmost container of visual content within a [PageNode](classes/page-node.md). When a page contains multiple artboards, each represents a keyframe "scene" in the page's animation timeline. |
 | [BaseNode](classes/base-node.md) | A "node" represents an object in the scenegraph, the document's visual content tree. This base class includes only the most fundamental nonvisual properties that even nodes near the top of the document structure share (such as PageNode). The more tangible visual content typically extends the richer Node class which extends BaseNode with additional properties. |
-| [BitmapImage](classes/bitmap-image.md) | Represents a bitmap image resource. Use [Editor.loadBitmapImage](classes/editor.md#loadbitmapimage) to create a BitmapImage, and then [Editor.createImageContainer](classes/editor.md#createimagecontainer) to display it in the document by creating a MediaContainerNode structure. |
+| [BitmapImage](classes/bitmap-image.md) | Represents a bitmap image resource. Use [Editor.loadBitmapImage](classes/editor.md#loadbitmapimage) to create a BitmapImage, and then [Editor.createImageContainer](classes/editor.md#createimagecontainer) to display it in the document by creating a MediaContainerNode structure. To get the BitmapImage of an image that is already in the document, use [ImageRectangleNode.fetchBitmapImage](classes/image-rectangle-node.md#fetchbitmapimage). |
 | [ColorUtils](classes/color-utils.md) | Utility methods for working with color values. |
 | [ComplexShapeNode](classes/complex-shape-node.md) | A ComplexShapeNode is a complex prepackaged shape that appears as a leaf node in the UI, even if it is composed of multiple separate paths. |
 | [Context](classes/context.md) | Contains the user's current selection state, indicating the content they are focused on. |
@@ -95,7 +95,7 @@ hideEditInGitHub: true
 
 | Interface | Description |
 | ------ | ------ |
-| [TextContent](interfaces/text-content.md) | **Experimental** |
+| [TextContent](interfaces/text-content.md) | The values yielded by [VisualNode.allTextContent](classes/visual-node.md#alltextcontent) and [ActivePageNode.allTextContent](classes/active-page-node.md#alltextcontent). |
 | [CharacterStyles](interfaces/character-styles.md) | Text styles that can be applied to any range of characters, even a short span like a single word. (Contrast with ParagraphStyles, which must be applied to an entire paragraph atomically). |
 | [CharacterStylesInput](interfaces/character-styles-input.md) | Variant of [CharacterStyles](interfaces/character-styles.md) with all style fields optional, used for applyCharacterStyles(). When using that API, any fields not specified are left unchanged, preserving the text's existing styles. |
 | [CharacterStylesRangeInput](interfaces/character-styles-range-input.md) | Variant of [CharacterStylesRange](interfaces/character-styles-range.md) with all style fields optional, along with the range of characters they apply to. Used for the characterStyleRanges setter. When invoking the setter, any fields not specified are reset to their defaults. |
@@ -105,7 +105,7 @@ hideEditInGitHub: true
 | [Fill](interfaces/fill.md) | Base interface representing any fill in the scenegraph. See [FillableNode](classes/fillable-node.md). Currently, you can only create [ColorFill](interfaces/color-fill.md)s, but you might encounter other fill types when reading scenegraph content. |
 | [ColorFill](interfaces/color-fill.md) | Represents a solid-color fill. |
 | [IFillableNode](interfaces/i-fillable-node.md) | Interface for [FillableNode](classes/fillable-node.md) *and* any other nodes with a similar `fill` property that do not directly inherit from the FillableNode class. |
-| [ReplaceMediaWithEditedImageOptions](interfaces/replace-media-with-edited-image-options.md) | **Experimental** |
+| [ReplaceMediaWithEditedImageOptions](interfaces/replace-media-with-edited-image-options.md) | Options for [MediaContainerNode.replaceMediaWithEditedImage](classes/media-container-node.md#replacemediawitheditedimage). |
 | [IMediaContainerNode](interfaces/i-media-container-node.md) | Interface for nodes that contain media. |
 | [CommonResizeOptions](interfaces/common-resize-options.md) | An interface for arbitrary resize operations regardless of whether given a width or height when using [Node.resize](classes/node.md#resize). |
 | [RescaleProportionalToWidthOptions](interfaces/rescale-proportional-to-width-options.md) | An interface for rescaling the node based on a given width when using [Node.resize](classes/node.md#resize). |
@@ -131,8 +131,8 @@ hideEditInGitHub: true
 | [AutoHeightTextLayout](interfaces/auto-height-text-layout.md) | Auto-height text: Width is explicitly set, and text wraps to use as much vertical space as necessary to display the full content. |
 | [AreaTextLayout](interfaces/area-text-layout.md) | Area text: both width and height are explicitly set. If text content is too long to fit, the end of the text will be clipped. If text content is short, the frame's bounds will occupy extra height that is just blank space. |
 | [UnsupportedTextLayout](interfaces/unsupported-text-layout.md) | Represents a text layout the API does not yet support setting or reading the details of. |
-| [CreateRenditionOptions](interfaces/create-rendition-options.md) | **Experimental** |
-| [CreateRenditionResult](interfaces/create-rendition-result.md) | **Experimental** |
+| [CreateRenditionOptions](interfaces/create-rendition-options.md) | An interface for configuring [VisualNode.createRendition](classes/visual-node.md#createrendition). |
+| [CreateRenditionResult](interfaces/create-rendition-result.md) | An interface for the result of [VisualNode.createRendition](classes/visual-node.md#createrendition). |
 | [IVisualNodeBounds](interfaces/i-visual-node-bounds.md) | An interface for the bounds of a [VisualNode](classes/visual-node.md). |
 | [RectangleGeometry](interfaces/rectangle-geometry.md) | - |
 | [Rect](interfaces/rect.md) | - |

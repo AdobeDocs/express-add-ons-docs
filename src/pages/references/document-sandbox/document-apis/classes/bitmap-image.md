@@ -9,7 +9,8 @@ hideEditInGitHub: true
 # Class: BitmapImage
 
 Represents a bitmap image resource. Use [Editor.loadBitmapImage](editor.md#loadbitmapimage) to create a BitmapImage, and then [Editor.createImageContainer](editor.md#createimagecontainer)
-to display it in the document by creating a MediaContainerNode structure.
+to display it in the document by creating a MediaContainerNode structure. To get the BitmapImage of an image that is already
+in the document, use [ImageRectangleNode.fetchBitmapImage](image-rectangle-node.md#fetchbitmapimage).
 
 ## Constructors
 
@@ -68,12 +69,6 @@ Original height of the bitmap in pixels.
 ```ts
 data(): Promise<Blob>;
 ```
-
-**`Experimental`**
-
-<InlineAlert slots="text" variant="warning"/>
-
-**IMPORTANT:** This is currently **_experimental only_** and should not be used in any add-ons you will be distributing until it has been declared stable. To use it, you will first need to set the `experimentalApis` flag to `true` in the [`requirements`](../../../manifest/index.md#requirements) section of the `manifest.json`.
 
 Fetches the bitmap data as a Blob. Waits up to 1 minute for the bitmap to be available if necessary.
 

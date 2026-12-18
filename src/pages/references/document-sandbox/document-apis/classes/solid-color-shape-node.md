@@ -107,12 +107,6 @@ The children of a Node are always other Node classes (never the more minimal Bas
 get allDescendants(): Readonly<Iterable<Node>>;
 ```
 
-**`Experimental`**
-
-<InlineAlert slots="text" variant="warning"/>
-
-**IMPORTANT:** This is currently **_experimental only_** and should not be used in any add-ons you will be distributing until it has been declared stable. To use it, you will first need to set the `experimentalApis` flag to `true` in the [`requirements`](../../../manifest/index.md#requirements) section of the `manifest.json`.
-
 Helper to recursively traverse *all* the exposed scenegraph content within the subtree of this node.
 Every container node and every leaf node will be visited via a pre-order tree traversal.
 Although once called the list of direct descendants is static, changes to further descendants may appear while
@@ -508,12 +502,6 @@ meaningful comparison or conversion between the bounds or coordinate spaces of s
 get allTextContent(): Readonly<Iterable<TextContent>>;
 ```
 
-**`Experimental`**
-
-<InlineAlert slots="text" variant="warning"/>
-
-**IMPORTANT:** This is currently **_experimental only_** and should not be used in any add-ons you will be distributing until it has been declared stable. To use it, you will first need to set the `experimentalApis` flag to `true` in the [`requirements`](../../../manifest/index.md#requirements) section of the `manifest.json`.
-
 Helper to process all text content that is found as part of or within this node. This can be hard to do correctly
 via manual tree traversal since multiple [ThreadedTextNode](threaded-text-node.md) can share a single [TextContentModel](text-content-model.md).
 
@@ -747,12 +735,6 @@ Resizes this node based on the given [ResizeOptions](../type-aliases/resize-opti
 hasDescendant(node): boolean;
 ```
 
-**`Experimental`**
-
-<InlineAlert slots="text" variant="warning"/>
-
-**IMPORTANT:** This is currently **_experimental only_** and should not be used in any add-ons you will be distributing until it has been declared stable. To use it, you will first need to set the `experimentalApis` flag to `true` in the [`requirements`](../../../manifest/index.md#requirements) section of the `manifest.json`.
-
 Returns true if the given node is a descendant (i.e. within the subtree) of this node.
 Returns false if passed `this` itself, as a node is not inside its own subtree.
 
@@ -804,12 +786,6 @@ another (the target node need not be an ancestor of this node, nor vice versa).
 ```ts
 createRendition(options?): Promise<CreateRenditionResult>;
 ```
-
-**`Experimental`**
-
-<InlineAlert slots="text" variant="warning"/>
-
-**IMPORTANT:** This is currently **_experimental only_** and should not be used in any add-ons you will be distributing until it has been declared stable. To use it, you will first need to set the `experimentalApis` flag to `true` in the [`requirements`](../../../manifest/index.md#requirements) section of the `manifest.json`.
 
 Generates a rendition of this node and its descendants.
 

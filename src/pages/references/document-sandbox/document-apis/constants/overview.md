@@ -66,7 +66,7 @@ const listStyle = {
 
 | Enumeration                                                         | Description                                                                                                                                                             |
 | ------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [CreateRenditionFormat](../enumerations/create-rendition-format.md) | **Experimental**                                                                                                                                                        |
+| [CreateRenditionFormat](../enumerations/create-rendition-format.md) | The format of the rendition output.                                                                                                                                     |
 | [OrderedListNumbering](../enumerations/ordered-list-numbering.md)   | Numbering types used to display ordered lists: 1, A, a, I, i 01, 001.                                                                                                   |
 | [ParagraphListType](../enumerations/paragraph-list-type.md)         | Indicates list type: see [UnorderedListStyleInput](../interfaces/unordered-list-style-input.md) and [OrderedListStyleInput](../interfaces/ordered-list-style-input.md). |
-| [TextStyleSource](../enumerations/text-style-source.md)             | **Experimental**                                                                                                                                                        |
+| [TextStyleSource](../enumerations/text-style-source.md)             | Indicates which existing text to match the style of when inserting new text or replacing text.                                                                          |

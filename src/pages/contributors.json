@@ -379,12 +379,12 @@
     {
       "page": "/guides/getting-started/changelog",
       "avatars": [
+        "https://avatars.githubusercontent.com/u/5939127?v=4",
         "https://avatars.githubusercontent.com/u/359935?v=4",
         "https://avatars.githubusercontent.com/u/113968869?v=4",
-        "https://avatars.githubusercontent.com/u/5939127?v=4",
         "https://avatars.githubusercontent.com/u/14320591?v=4"
       ],
-      "lastUpdated": "11/24/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/guides/getting-started/code-playground",
@@ -836,7 +836,7 @@
       "avatars": [
         "https://avatars.githubusercontent.com/u/5939127?v=4"
       ],
-      "lastUpdated": "9/7/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/guides/learn/samples",
@@ -1005,8 +1005,8 @@
     {
       "page": "/references/changelog",
       "avatars": [
-        "https://avatars.githubusercontent.com/u/359935?v=4",
         "https://avatars.githubusercontent.com/u/5939127?v=4",
+        "https://avatars.githubusercontent.com/u/359935?v=4",
         "https://avatars.githubusercontent.com/u/14320591?v=4",
         "https://avatars.githubusercontent.com/u/113968869?v=4",
         "https://avatars.githubusercontent.com/u/77717258?v=4",
@@ -1014,7 +1014,7 @@
         "https://avatars.githubusercontent.com/u/97891206?v=4",
         "https://avatars.githubusercontent.com/u/25365634?v=4"
       ],
-      "lastUpdated": "11/24/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/references/document-sandbox/",
@@ -1052,7 +1052,7 @@
       "avatars": [
         "https://avatars.githubusercontent.com/u/5939127?v=4"
       ],
-      "lastUpdated": "7/30/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/references/document-sandbox/document-apis/classes/add-on-data",
@@ -1079,7 +1079,7 @@
         "https://avatars.githubusercontent.com/u/113968869?v=4",
         "https://avatars.githubusercontent.com/u/14320591?v=4"
       ],
-      "lastUpdated": "6/30/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/references/document-sandbox/document-apis/classes/available-font",
@@ -1115,7 +1115,7 @@
         "https://avatars.githubusercontent.com/u/113968869?v=4",
         "https://avatars.githubusercontent.com/u/14320591?v=4"
       ],
-      "lastUpdated": "4/17/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/references/document-sandbox/document-apis/classes/color-utils",
@@ -1133,7 +1133,7 @@
         "https://avatars.githubusercontent.com/u/113968869?v=4",
         "https://avatars.githubusercontent.com/u/14320591?v=4"
       ],
-      "lastUpdated": "6/30/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/references/document-sandbox/document-apis/classes/context",
@@ -1158,7 +1158,7 @@
         "https://avatars.githubusercontent.com/u/113968869?v=4",
         "https://avatars.githubusercontent.com/u/14320591?v=4"
       ],
-      "lastUpdated": "6/30/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/references/document-sandbox/document-apis/classes/express-context",
@@ -1202,7 +1202,7 @@
         "https://avatars.githubusercontent.com/u/113968869?v=4",
         "https://avatars.githubusercontent.com/u/14320591?v=4"
       ],
-      "lastUpdated": "6/30/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/references/document-sandbox/document-apis/classes/fonts",
@@ -1219,7 +1219,7 @@
         "https://avatars.githubusercontent.com/u/113968869?v=4",
         "https://avatars.githubusercontent.com/u/14320591?v=4"
       ],
-      "lastUpdated": "6/30/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/references/document-sandbox/document-apis/classes/grid-layout-node",
@@ -1228,7 +1228,7 @@
         "https://avatars.githubusercontent.com/u/113968869?v=4",
         "https://avatars.githubusercontent.com/u/14320591?v=4"
       ],
-      "lastUpdated": "6/30/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/references/document-sandbox/document-apis/classes/group-node",
@@ -1237,7 +1237,7 @@
         "https://avatars.githubusercontent.com/u/113968869?v=4",
         "https://avatars.githubusercontent.com/u/14320591?v=4"
       ],
-      "lastUpdated": "6/30/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/references/document-sandbox/document-apis/classes/image-rectangle-node",
@@ -1246,7 +1246,7 @@
         "https://avatars.githubusercontent.com/u/113968869?v=4",
         "https://avatars.githubusercontent.com/u/14320591?v=4"
       ],
-      "lastUpdated": "6/30/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/references/document-sandbox/document-apis/classes/item-list",
@@ -1264,7 +1264,7 @@
         "https://avatars.githubusercontent.com/u/113968869?v=4",
         "https://avatars.githubusercontent.com/u/14320591?v=4"
       ],
-      "lastUpdated": "6/30/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/references/document-sandbox/document-apis/classes/media-container-node",
@@ -1273,7 +1273,7 @@
         "https://avatars.githubusercontent.com/u/113968869?v=4",
         "https://avatars.githubusercontent.com/u/14320591?v=4"
       ],
-      "lastUpdated": "6/30/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/references/document-sandbox/document-apis/classes/media-rectangle-node",
@@ -1282,7 +1282,7 @@
         "https://avatars.githubusercontent.com/u/113968869?v=4",
         "https://avatars.githubusercontent.com/u/14320591?v=4"
       ],
-      "lastUpdated": "6/30/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/references/document-sandbox/document-apis/classes/node",
@@ -1290,7 +1290,7 @@
         "https://avatars.githubusercontent.com/u/5939127?v=4",
         "https://avatars.githubusercontent.com/u/14320591?v=4"
       ],
-      "lastUpdated": "6/30/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/references/document-sandbox/document-apis/classes/page-list",
@@ -1299,7 +1299,7 @@
         "https://avatars.githubusercontent.com/u/14320591?v=4",
         "https://avatars.githubusercontent.com/u/113968869?v=4"
       ],
-      "lastUpdated": "7/30/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/references/document-sandbox/document-apis/classes/page-node",
@@ -1317,7 +1317,7 @@
         "https://avatars.githubusercontent.com/u/113968869?v=4",
         "https://avatars.githubusercontent.com/u/14320591?v=4"
       ],
-      "lastUpdated": "6/30/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/references/document-sandbox/document-apis/classes/read-only-item-list",
@@ -1344,7 +1344,7 @@
         "https://avatars.githubusercontent.com/u/113968869?v=4",
         "https://avatars.githubusercontent.com/u/14320591?v=4"
       ],
-      "lastUpdated": "6/30/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/references/document-sandbox/document-apis/classes/restricted-item-list",
@@ -1362,7 +1362,7 @@
         "https://avatars.githubusercontent.com/u/113968869?v=4",
         "https://avatars.githubusercontent.com/u/14320591?v=4"
       ],
-      "lastUpdated": "6/30/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/references/document-sandbox/document-apis/classes/standalone-text-content-model",
@@ -1371,7 +1371,7 @@
         "https://avatars.githubusercontent.com/u/113968869?v=4",
         "https://avatars.githubusercontent.com/u/14320591?v=4"
       ],
-      "lastUpdated": "3/27/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/references/document-sandbox/document-apis/classes/standalone-text-node",
@@ -1380,7 +1380,7 @@
         "https://avatars.githubusercontent.com/u/113968869?v=4",
         "https://avatars.githubusercontent.com/u/14320591?v=4"
       ],
-      "lastUpdated": "6/30/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/references/document-sandbox/document-apis/classes/strokable-node",
@@ -1389,7 +1389,7 @@
         "https://avatars.githubusercontent.com/u/113968869?v=4",
         "https://avatars.githubusercontent.com/u/14320591?v=4"
       ],
-      "lastUpdated": "6/30/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/references/document-sandbox/document-apis/classes/stroke-shape-node",
@@ -1398,7 +1398,7 @@
         "https://avatars.githubusercontent.com/u/113968869?v=4",
         "https://avatars.githubusercontent.com/u/14320591?v=4"
       ],
-      "lastUpdated": "6/30/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/references/document-sandbox/document-apis/classes/text-content-model",
@@ -1407,7 +1407,7 @@
         "https://avatars.githubusercontent.com/u/113968869?v=4",
         "https://avatars.githubusercontent.com/u/14320591?v=4"
       ],
-      "lastUpdated": "4/17/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/references/document-sandbox/document-apis/classes/text-node",
@@ -1416,7 +1416,7 @@
         "https://avatars.githubusercontent.com/u/113968869?v=4",
         "https://avatars.githubusercontent.com/u/14320591?v=4"
       ],
-      "lastUpdated": "6/30/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/references/document-sandbox/document-apis/classes/text-node-content-model",
@@ -1425,7 +1425,7 @@
         "https://avatars.githubusercontent.com/u/113968869?v=4",
         "https://avatars.githubusercontent.com/u/14320591?v=4"
       ],
-      "lastUpdated": "3/27/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/references/document-sandbox/document-apis/classes/threaded-text-content-model",
@@ -1434,7 +1434,7 @@
         "https://avatars.githubusercontent.com/u/113968869?v=4",
         "https://avatars.githubusercontent.com/u/14320591?v=4"
       ],
-      "lastUpdated": "8/12/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/references/document-sandbox/document-apis/classes/threaded-text-list",
@@ -1452,7 +1452,7 @@
         "https://avatars.githubusercontent.com/u/113968869?v=4",
         "https://avatars.githubusercontent.com/u/14320591?v=4"
       ],
-      "lastUpdated": "6/30/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/references/document-sandbox/document-apis/classes/unavailable-font",
@@ -1470,7 +1470,7 @@
         "https://avatars.githubusercontent.com/u/113968869?v=4",
         "https://avatars.githubusercontent.com/u/14320591?v=4"
       ],
-      "lastUpdated": "6/30/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/references/document-sandbox/document-apis/classes/unknown-node",
@@ -1479,7 +1479,7 @@
         "https://avatars.githubusercontent.com/u/113968869?v=4",
         "https://avatars.githubusercontent.com/u/14320591?v=4"
       ],
-      "lastUpdated": "6/30/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/references/document-sandbox/document-apis/classes/visual-node",
@@ -1488,14 +1488,14 @@
         "https://avatars.githubusercontent.com/u/113968869?v=4",
         "https://avatars.githubusercontent.com/u/14320591?v=4"
       ],
-      "lastUpdated": "7/30/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/references/document-sandbox/document-apis/constants/overview",
       "avatars": [
         "https://avatars.githubusercontent.com/u/5939127?v=4"
       ],
-      "lastUpdated": "7/31/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/references/document-sandbox/document-apis/enumerations/arrow-head-type",
@@ -1520,7 +1520,7 @@
       "avatars": [
         "https://avatars.githubusercontent.com/u/5939127?v=4"
       ],
-      "lastUpdated": "3/27/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/references/document-sandbox/document-apis/enumerations/editor-event",
@@ -1628,7 +1628,7 @@
       "avatars": [
         "https://avatars.githubusercontent.com/u/5939127?v=4"
       ],
-      "lastUpdated": "3/27/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/references/document-sandbox/document-apis/enumerations/visual-effect-type",
@@ -1742,7 +1742,7 @@
         "https://avatars.githubusercontent.com/u/113968869?v=4",
         "https://avatars.githubusercontent.com/u/14320591?v=4"
       ],
-      "lastUpdated": "6/30/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/references/document-sandbox/document-apis/interfaces/create-rendition-options",
@@ -1751,7 +1751,7 @@
         "https://avatars.githubusercontent.com/u/113968869?v=4",
         "https://avatars.githubusercontent.com/u/14320591?v=4"
       ],
-      "lastUpdated": "3/27/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/references/document-sandbox/document-apis/interfaces/create-rendition-result",
@@ -1760,7 +1760,7 @@
         "https://avatars.githubusercontent.com/u/113968869?v=4",
         "https://avatars.githubusercontent.com/u/14320591?v=4"
       ],
-      "lastUpdated": "3/27/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/references/document-sandbox/document-apis/interfaces/fill",
@@ -1914,7 +1914,7 @@
       "avatars": [
         "https://avatars.githubusercontent.com/u/5939127?v=4"
       ],
-      "lastUpdated": "3/27/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/references/document-sandbox/document-apis/interfaces/rescale-proportional-to-height-options",
@@ -1984,7 +1984,7 @@
         "https://avatars.githubusercontent.com/u/113968869?v=4",
         "https://avatars.githubusercontent.com/u/14320591?v=4"
       ],
-      "lastUpdated": "6/30/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/references/document-sandbox/document-apis/interfaces/text-frame-area-geometry",
@@ -2035,7 +2035,7 @@
         "https://avatars.githubusercontent.com/u/23693692?v=4",
         "https://avatars.githubusercontent.com/u/359935?v=4"
       ],
-      "lastUpdated": "8/12/2026"
+      "lastUpdated": "12/18/2026"
     },
     {
       "page": "/references/document-sandbox/document-apis/type-aliases/editor-event-handler",

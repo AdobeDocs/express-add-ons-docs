@@ -8,17 +8,11 @@ hideEditInGitHub: true
 
 # Enumeration: CreateRenditionFormat
 
-**`Experimental`**
-
-<InlineAlert slots="text" variant="warning"/>
-
-**IMPORTANT:** This is currently **_experimental only_** and should not be used in any add-ons you will be distributing until it has been declared stable. To use it, you will first need to set the `experimentalApis` flag to `true` in the [`requirements`](../../../manifest/index.md#requirements) section of the `manifest.json`.
-
 The format of the rendition output.
 
 ## Enumeration Members
 
-| Enumeration Member | Value |
-| ------ | ------ |
-| `png` | `"png"` |
-| `jpeg` | `"jpeg"` |
+| Enumeration Member | Value | Description |
+| ------ | ------ | ------ |
+| `png` | `"png"` | PNG format (lossless). This is the default. |
+| `jpeg` | `"jpeg"` | JPEG format (lossy). |
